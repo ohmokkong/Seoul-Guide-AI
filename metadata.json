@@ -1,0 +1,7 @@
+{
+  "name": "Seoul Guide AI",
+  "description": "An intelligent travel assistant for exploring Seoul, South Korea. Get itineraries, food recommendations, and cultural insights powered by Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
